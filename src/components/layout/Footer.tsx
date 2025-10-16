@@ -44,11 +44,11 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-sm text-gray-300">
                 <MapPin className="h-5 w-5 flex-shrink-0 mt-0.5" />
-                <span>3 Baronsfield, Stoke Road, Bletchley, Milton Keynes, MK2 2SA</span>
+                <span>39 Cambridge Street, Wolverton, Milton Keynes, MK12 5AE</span>
               </li>
               <li className="flex items-center gap-2 text-sm text-gray-300">
                 <Phone className="h-5 w-5 flex-shrink-0" />
-                <span>01908 041800</span>
+                <span>01908 226138</span>
               </li>
               <li className="flex items-center gap-2 text-sm text-gray-300">
                 <Mail className="h-5 w-5 flex-shrink-0" />

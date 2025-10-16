@@ -4,7 +4,7 @@ import { Phone, Mail, MapPin, Clock } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Contact Us | Jennings Solicitors Milton Keynes",
-  description: "Contact Jennings Solicitors. Milton Keynes legal services. Call 01908 041800 or email. Office hours 9:30am-4:30pm. Evening appointments available.",
+  description: "Contact Jennings Solicitors. Milton Keynes legal services. Call 01908 226138 or email. Office hours 9:30am-4:30pm. Evening appointments available.",
 };
 
 export default function ContactPage() {
@@ -27,7 +27,7 @@ export default function ContactPage() {
                   <Phone className="h-6 w-6 text-jennings-blue flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-jennings-gray mb-1">Phone</h3>
-                    <a href="tel:01908041800" className="text-gray-600 hover:text-jennings-blue">01908 041800</a>
+                    <a href="tel:01908226138" className="text-gray-600 hover:text-jennings-blue">01908 226138</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -41,7 +41,7 @@ export default function ContactPage() {
                   <MapPin className="h-6 w-6 text-jennings-blue flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-jennings-gray mb-1">Address</h3>
-                    <p className="text-gray-600">3 Baronsfield<br/>Stoke Road, Bletchley<br/>Milton Keynes<br/>MK2 2SA</p>
+                    <p className="text-gray-600">39 Cambridge Street<br/>Wolverton<br/>Milton Keynes<br/>MK12 5AE</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">

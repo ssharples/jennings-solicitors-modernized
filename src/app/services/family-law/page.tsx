@@ -153,9 +153,9 @@ export default function FamilyLawPage() {
                   <div>
                     <h3 className="font-semibold text-jennings-gray mb-3">Contact Us</h3>
                     <div className="space-y-3">
-                      <a href="tel:01908041800" className="flex items-center gap-3 text-gray-600 hover:text-jennings-blue transition-colors">
+                      <a href="tel:01908226138" className="flex items-center gap-3 text-gray-600 hover:text-jennings-blue transition-colors">
                         <Phone className="h-5 w-5 flex-shrink-0" />
-                        <span>01908 041800</span>
+                        <span>01908 226138</span>
                       </a>
                       <a href="mailto:info@jenningssolicitors.com" className="flex items-center gap-3 text-gray-600 hover:text-jennings-blue transition-colors">
                         <Mail className="h-5 w-5 flex-shrink-0" />
@@ -217,7 +217,7 @@ export default function FamilyLawPage() {
             Contact us today for a confidential consultation. We&apos;re here to support you through this difficult time.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:01908041800">
+            <a href="tel:01908226138">
               <Button size="lg" className="bg-white text-jennings-gray hover:bg-gray-100">
                 Call Now
               </Button>

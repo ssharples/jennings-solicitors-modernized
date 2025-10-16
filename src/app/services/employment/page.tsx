@@ -84,9 +84,9 @@ export default function EmploymentPage() {
                   <div>
                     <h3 className="font-semibold text-jennings-gray mb-3">Contact Us</h3>
                     <div className="space-y-3">
-                      <a href="tel:01908041800" className="flex items-center gap-3 text-gray-600 hover:text-jennings-blue transition-colors">
+                      <a href="tel:01908226138" className="flex items-center gap-3 text-gray-600 hover:text-jennings-blue transition-colors">
                         <Phone className="h-5 w-5 flex-shrink-0" />
-                        <span>01908 041800</span>
+                        <span>01908 226138</span>
                       </a>
                       <a href="mailto:info@jenningssolicitors.com" className="flex items-center gap-3 text-gray-600 hover:text-jennings-blue transition-colors">
                         <Mail className="h-5 w-5 flex-shrink-0" />
@@ -116,7 +116,7 @@ export default function EmploymentPage() {
           <h2 className="font-serif text-3xl font-bold mb-4">Employment Law Issue?</h2>
           <p className="text-xl mb-8 max-w-2xl mx-auto text-gray-100">Contact us today for expert employment law advice tailored to your situation.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:01908041800"><Button size="lg" className="bg-white text-jennings-gray hover:bg-gray-100">Call Now</Button></a>
+            <a href="tel:01908226138"><Button size="lg" className="bg-white text-jennings-gray hover:bg-gray-100">Call Now</Button></a>
             <Link href="/contact"><Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">Contact Form</Button></Link>
           </div>
         </div>
